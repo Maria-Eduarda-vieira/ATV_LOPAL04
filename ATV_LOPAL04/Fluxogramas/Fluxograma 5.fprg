@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-14 11:26:35 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODE2OzIwMjYtMDQtMTQ7IjEwOjEzOjM4ICI7Mjg1Ng=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODE2OzIwMjYtMDQtMTQ7IjExOjI2OjM1ICI7NDsyOTY5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="salario" type="Real" array="False" size=""/>
+            <declare name="fiador, nome" type="String" array="False" size=""/>
+            <output expression="&quot;Informe o sal&#225;rio:&quot;" newline="True"/>
+            <input variable="salario"/>
+            <output expression="&quot;Possui fiador?:&quot;" newline="True"/>
+            <input variable="fiador"/>
+            <output expression="&quot;Possui nome sujo no Serasa?:&quot;" newline="True"/>
+            <input variable="nome"/>
+            <if expression="salario&gt;2000 or fiador=(&quot;s&quot;)and nome=(&quot;n&quot;)">
+                <then>
+                    <output expression="&quot;Empr&#233;stimo aprovado&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Empr&#233;stimo negado&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
